@@ -5,6 +5,7 @@ stitch density it builds the yarn mesh, relaxes it into its 3-D shape and pulls 
 ratio (how much the fabric narrows or widens when pulled; negative means it widens, called auxetic).
 
 Final-year textile technology project. Software only: no fabric was made to check the examples below.
+Logic and structure handled by me, code handled by Claude Opus 5.5 & 5.6
 
 ## Run it
 
