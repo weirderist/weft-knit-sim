@@ -1,0 +1,198 @@
+{
+ "notes": [
+  "tester gauge 9.51 mm (jaw centroids minus the grip depth; nearest clamped points 3.83 mm)",
+  "waist at step 0 (clamps on, no pull): narrowest middle width 10.10 mm vs 17.36 mm at the jaws (ratio 0.58; < 1 = a waist)",
+  "break point: interpolated to the breaking strain 0.062 between grip 1.000 (largest yarn strain 0.0594) and the pre-cut state of grip 1.010 (0.0662)",
+  "note: the closest two yarns (axes 0.6471 x 2R, core 0.6829) were as close at the first step (0.6471): pressed in the relaxed or clamped state, not a snag that formed during the pull",
+  "first break: 6 segment(s), at [0.065, 0.055, 0.043, 0.03, 0.015, -0.001] of the gauge (0 = near clamp, 1 = far clamp; outside 0..1 = at a clamp), course(s) [1, 1, 1, 1, 1, 1]",
+  "equilibrium: grip-force imbalance / force, median 0.00, largest 0.00 over the loaded steps",
+  "clamps: end rows held as they lay folded (no jaw press)",
+  "balance test: 54 of 54 steps at rest (the two grips pull equally within the tolerance)",
+  "width split at grip 1.00 (width_split.py): plan width -43.3 % = network across -29.0 % x folds opening -20.1 %; fold ratio across 0.59 -> 0.47 (1 = flat)",
+  "before the first yarn break: tape rectangle length +111.8 %, plan width -49.3 % (3-D width -48.5 %), height range of the tape region 2.76 -> 5.48 mm",
+  "Singal protocol (Singal et al. 2024, Nat. Commun., Supp. Table 12 p. 43 and Methods: clamp-mark strain, pins at the narrowest waist, linear fit to 30 N): nu = 0.324 from 44 points, strain 0.000 to 1.072; force cap 11.6 N (12 stitches across) (UNSOURCED width scaling of 30 N x stitches/31; bands 0.2-0.8 UNSOURCED)",
+  "OVERALL AUXETICITY, uniaxial (K S8 20 Dec: work-weighted mean tangent nu = - integral F d eps_T / integral F d eps_L, exact, no derivative; same strains): to the first break -0.073, without the last 10 % of the work 0.295, to the force cap 0.553",
+  "Singal protocol, PRECONDITIONED start (SI p. 17; strains re-zeroed at the first load, grip strain 0.050, 0.176 N): nu = 0.353 from 42 points, strain 0.000 to 0.974",
+  "vs singal2024_cotton_rib_wale (singal protocol, preconditioned strains): RMS nu difference 0.171, mean model - paper +0.116, over 26 points (strain 0.03-0.53)",
+  "TWO-PHASE (uniaxial, K S9 21 Dec; boundary = force_knee (K 21 Dec: the work rate rises steeply = the force knee; cross-check: energy crossover, more than 0.5 of a step work stored as yarn stretching, Ding et al. 2023, at 0.982): boundary at grip strain 0.820 (tester 1.022), 5.55 N: phase 1 work-nu 0.421 (secant 0.287), phase 2 work-nu -0.451 (linear fit 2.620), phase 1 work 0.0089 J = 15 % of 0.0596 J; overall work-nu from step 0 -0.071 (preconditioned -0.073)",
+  "two-phase work-nu on the CENTRE-LINE width (without the outermost stitches, which can flare at a cut side): phase 1 0.569, phase 2 2.676, overall 0.853",
+  "vs singal2024_cotton_rib_wale TWO-PHASE (each curve split at its own force knee): knee strain model 1.022 / paper 0.410; phase 1 work-nu model 0.421 / paper 0.286; AFTER UNFOLDING (phase 2) work-nu model -0.451 / paper 0.201; SAME FORCE WINDOW (A37): model knee on data <= the scaled cap 0.947, model phase-2 points under the cap 3, ill-conditioned False",
+  "CENTRE-LINE protocol (Singal 2024 SI pp. 19, 38; Poincloux 2018): width between the 2nd stitch lines in from each side, middle third; strain zero at the first load (grip strain 0.050, 0.176 N; taken up before it: unrolling / slack): nu = 0.365, linear fit to the force cap, 42 points, strain 0.000 to 0.974",
+  "strength: first break 45 N = 23.6 N/cm = 118 N per 50 mm, peak 45 N = 23.6 N/cm at grip strain 1.005 after 1 yarn breaks; torn at 1.030; nominal width 19.0 mm (stitches across / WPI x 25.4 mm)"
+ ],
+ "tape_step0": {
+  "L": 5.427947124650458,
+  "W": 5.261526247368411,
+  "W3": 5.278272674269183,
+  "ext": 10.498759299999998,
+  "z": 2.7583146
+ },
+ "tape_points": {
+  "A": 175,
+  "B": 188,
+  "C": 190,
+  "D": 190,
+  "MID": 1972
+ },
+ "force_tare_N": -0.0072321682071437325,
+ "first_break": {
+  "kind": "first yarn break",
+  "force_N": 44.9555530969304,
+  "eps_long": 1.118262136708349,
+  "eps_trans": -0.49308545420467476,
+  "eps_trans_3d": -0.4846720293830836,
+  "eps_trans_extent": -0.18769736030295914,
+  "z_range": 5.481291917690814,
+  "eps_grip": 1.004590414241317,
+  "max_yarn_strain": 0.0625,
+  "phi": 0.45904142413168414,
+  "force_tared_N": 44.96278526513755,
+  "imbalance_ratio": null,
+  "nu": 0.4409390589366571
+ },
+ "unfold": {
+  "tape_length_change": 1.118262136708349,
+  "tape_width_change_plan": -0.49308545420467476,
+  "tape_width_change_3d": -0.4846720293830836,
+  "height_range_step0_mm": 2.7583146,
+  "height_range_last_mm": 5.481291917690814
+ },
+ "singal_preconditioned": {
+  "nu": 0.3527257786218691,
+  "points": 42,
+  "strain_range": [
+   0.0,
+   0.9735915957183219
+  ],
+  "first_load_grip_strain": 0.04986024954311803,
+  "first_load_force_N": 0.17608352970312915,
+  "nu_balanced_only": 0.3527257786218691,
+  "points_balanced_only": 42,
+  "steps_unbalanced": 0,
+  "nu_work_to_break": -0.07340860880985946,
+  "nu_work_no_last10": 0.2947973691466139,
+  "nu_work_to_cap": 0.5530601899423279
+ },
+ "singal_curve": {
+  "singal2024_cotton_rib_wale": {
+   "rms": 0.17126501240365327,
+   "bias": 0.1163908423330807,
+   "points": 26,
+   "strain_range": [
+    0.03,
+    0.53
+   ]
+  }
+ },
+ "two_phase": {
+  "method": "force_knee",
+  "boundary_grip_strain": 0.82,
+  "boundary_grip_strain_tester": 1.0221351156339196,
+  "estimates_grip_strain": {
+   "energy": 0.9818108835446963,
+   "force_knee": 0.82,
+   "geometric": null
+  },
+  "share_threshold": 0.5,
+  "gauge_mm": 11.853974646081461,
+  "EA_N": 122.83309027253658,
+  "e_stretch_step0_Nmm": 0.00019454593643890097,
+  "energy_logged_step0_Nmm": 10.103218938431038,
+  "work_ext_to_last_step_Nmm": 59.5791622542645,
+  "nu_overall_work_from_step0": -0.07102193229244454,
+  "nu_work_to_break_preconditioned": -0.07340860880985946,
+  "no_turns": true,
+  "force_at_boundary_N": 5.551262812256865,
+  "work_phase1_J": 0.00890362690772141,
+  "work_phase2_J": 0.050675535346543094,
+  "work_share_phase1": 0.14944196210285104,
+  "nu_phase1_work": 0.42103366188759406,
+  "nu_phase1_secant_at_boundary": 0.28723106949464794,
+  "nu_phase2_work": -0.45078101231597406,
+  "nu_phase2_fit": 2.619591109451651,
+  "nu_phase2_fit_points": 4,
+  "nu_phase2_fit_strain_range": [
+   0.0,
+   0.024657229458916463
+  ],
+  "force_cap_N": 11.612903225806452,
+  "phase2_points": 14,
+  "phase2_points_under_cap": 3,
+  "phase2_eps_long_span": 0.11095753256512375,
+  "phase2_ill_conditioned": true,
+  "knee_s_mm_capped": 9.009020731021911,
+  "knee_eps_grip_tester_capped": 0.9473447413192426,
+  "nu_phase1_work_centre": 0.5689088445981353,
+  "nu_phase2_work_centre": 2.6763902728935913,
+  "nu_overall_work_centre": 0.8531224190976826,
+  "curl_marker": {
+   "z_flat_mm": 0.90222432,
+   "ratio_step0": 3.057238137850241,
+   "ratio_last_before_break": 6.433857446893029,
+   "curl_out_threshold": 1.25,
+   "curl_out_grip_strain": null,
+   "note": "height range of the tape region / its flat-build value; UNSOURCED threshold"
+  }
+ },
+ "singal_curve_after_unfolding": {
+  "singal2024_cotton_rib_wale": {
+   "knee_strain": 0.41,
+   "knee_force_N": 7.903,
+   "nu_phase1_work": 0.2855371755424064,
+   "nu_phase2_work": 0.2011388673904411,
+   "model_knee_strain_tester": 1.0221351156339196,
+   "model_nu_phase1_work": 0.42103366188759406,
+   "model_nu_phase2_work": -0.45078101231597406,
+   "d_nu_phase2": -0.6519198797064152,
+   "model_knee_strain_tester_capped": 0.9473447413192426,
+   "model_phase2_points_under_cap": 3,
+   "model_phase2_ill_conditioned": false
+  }
+ },
+ "looped_share": {
+  "step0": 1.0,
+  "last_before_break": 1.0,
+  "first_loss_grip_strain": null,
+  "first_loss_force_N": null
+ },
+ "centre_line": {
+  "nu": 0.36517202751788486,
+  "points": 42,
+  "strain_range": [
+   0.0,
+   0.9735915957183219
+  ],
+  "first_load_grip_strain": 0.04986024954311803,
+  "first_load_force_N": 0.17608352970312915,
+  "width_first_load_mm": 8.176746237499998,
+  "width_step0_mm": 8.10024760625
+ },
+ "strength": {
+  "width_nominal_mm": 19.049999999999997,
+  "width_plan_step0_mm": 13.97054884,
+  "first_break_force_N": 44.96278526513755,
+  "peak_force_N": 44.96278526513755,
+  "peak_grip_strain": 1.004590414241317,
+  "breaks_at_peak": 1,
+  "torn_at_grip_strain": 1.03,
+  "last_grip_strain": 1.03,
+  "pulled_past_first_break": true,
+  "first_break_force_N_per_cm": 23.60251195020344,
+  "first_break_force_N_per_50mm": 118.01255975101719,
+  "peak_force_N_per_cm": 23.60251195020344,
+  "peak_force_N_per_50mm": 118.01255975101719
+ },
+ "tester_gauge": {
+  "mm": 9.509759581793034,
+  "rule": "jaw centroids minus the grip depth",
+  "nearest_points_mm": 3.830681619969244,
+  "jaw_centroids_mm": 11.853974646081461
+ },
+ "nu_singal_fit": 0.32381753354602943,
+ "singal_fit_points": 44,
+ "singal_fit_strain_range": [
+  0.0,
+  1.0719953651770378
+ ],
+ "singal_F_cap_N": 11.612903225806452
+}

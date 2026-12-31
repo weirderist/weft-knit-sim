@@ -1,0 +1,23 @@
+{
+ "own_since": "20261231",
+ "fabrics": [
+  {
+   "title": "Pattern 1, 40 wales x 36 courses",
+   "runs": [
+    "t-patternone-36x40-m5-cpu"
+   ]
+  },
+  {
+   "title": "Plain jersey",
+   "runs": [
+    "t-jersey-12-m4"
+   ]
+  },
+  {
+   "title": "1 x 1 rib",
+   "runs": [
+    "t-rib-12-m5"
+   ]
+  }
+ ]
+}

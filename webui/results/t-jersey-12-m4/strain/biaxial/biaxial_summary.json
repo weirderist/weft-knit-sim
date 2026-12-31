@@ -1,0 +1,86 @@
+{
+ "src": "/kaggle/working/run_p0",
+ "pull_axis": "x",
+ "nu_work_average": {
+  "pnu_xy": null,
+  "pnu_yx": null,
+  "pnu_area": null
+ },
+ "overall_auxeticity": {
+  "pnu_xy": {
+   "mean": null,
+   "share": null,
+   "strength": null,
+   "work": 0.0
+  },
+  "pnu_yx": {
+   "mean": null,
+   "share": null,
+   "strength": null,
+   "work": 0.0
+  },
+  "pnu_area": {
+   "mean": null,
+   "share": null,
+   "strength": null,
+   "work": 0.0
+  }
+ },
+ "clips": {
+  "bottom": 8,
+  "top": 8,
+  "left": 9,
+  "right": 9
+ },
+ "Lh_mm": 8.400020156151964,
+ "level_stages": 0,
+ "level_stop": null,
+ "start": "built",
+ "reference": {
+  "Lx": 9.705863401330268,
+  "Ly": 7.2247317396765744,
+  "A": 70.12225937655602
+ },
+ "reference_built": {
+  "Lx": 9.524914214692325,
+  "Ly": 7.26984713649022,
+  "A": 69.244670328996
+ },
+ "extents_built": {
+  "x": [
+   0.0,
+   19.05
+  ],
+  "y": [
+   0.23090884514204302,
+   14.780989469749894
+  ]
+ },
+ "unfold_end": {
+  "step": 0,
+  "s_mm": 0.0,
+  "eg": 0.0,
+  "force_N": -0.18571761455338437,
+  "work_J": 0.0,
+  "eps_x": -0.0003446685798967897,
+  "eps_y": 0.0013125296961169486,
+  "eps_A": 0.0009674087284736732
+ },
+ "first_break": {
+  "step": 87,
+  "s_mm": 3.570008566364589,
+  "eg": 0.42500000000000054,
+  "force_N": 17.793637695893075,
+  "work_J": 0.005852356866062488
+ },
+ "peak": {
+  "step": 87,
+  "s_mm": 3.570008566364589,
+  "eg": 0.42500000000000054,
+  "force_N": 17.793637695893075,
+  "work_J": 0.005852356866062488,
+  "work_kgfm": 0.0005967743180456616
+ },
+ "torn_at": null,
+ "finished": "2026-12-23T04:09:34"
+}

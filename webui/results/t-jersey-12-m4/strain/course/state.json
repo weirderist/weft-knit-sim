@@ -1,0 +1,3519 @@
+{
+ "state": "settled",
+ "history": [
+  {
+   "state": "loaded",
+   "t": "2026-12-22T09:20:45",
+   "note": "target-shellrun"
+  },
+  {
+   "state": "armed",
+   "t": "2026-12-22T09:20:52",
+   "note": ""
+  },
+  {
+   "state": "released",
+   "t": "2026-12-22T09:20:52",
+   "note": "1512 contacts"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:52:00",
+   "note": "outer loop start"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:52:07",
+   "note": "iter 0 E 30.0498 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:52:10",
+   "note": "iter 1 E 28.418 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:52:13",
+   "note": "iter 2 E 27.6517 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:52:17",
+   "note": "iter 3 E 26.3467 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:52:20",
+   "note": "iter 4 E 25.3209 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:52:24",
+   "note": "iter 5 E 24.4706 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:52:30",
+   "note": "iter 6 E 23.7405 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:52:32",
+   "note": "iter 7 E 23.6513 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:52:35",
+   "note": "iter 8 E 23.8471 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:52:39",
+   "note": "iter 9 E 22.2283 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:52:43",
+   "note": "iter 10 E 21.48 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:52:48",
+   "note": "iter 11 E 20.9557 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:52:52",
+   "note": "iter 12 E 19.9199 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:52:56",
+   "note": "iter 13 E 19.2854 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:53:00",
+   "note": "iter 14 E 18.909 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:53:05",
+   "note": "iter 15 E 18.6065 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:53:10",
+   "note": "iter 16 E 18.3025 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:53:13",
+   "note": "iter 17 E 18.1542 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:53:18",
+   "note": "iter 18 E 17.9405 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:53:22",
+   "note": "iter 19 E 17.6954 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:53:27",
+   "note": "iter 20 E 17.4672 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:53:32",
+   "note": "iter 21 E 17.2361 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:53:39",
+   "note": "iter 22 E 17.0433 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:53:43",
+   "note": "iter 23 E 16.9385 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:53:47",
+   "note": "iter 24 E 16.8484 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:53:52",
+   "note": "iter 25 E 16.7867 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:53:57",
+   "note": "iter 26 E 16.6986 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:54:02",
+   "note": "iter 27 E 16.6813 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:54:06",
+   "note": "iter 28 E 16.5837 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:54:14",
+   "note": "iter 29 E 16.5353 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:54:17",
+   "note": "iter 30 E 16.4964 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:54:21",
+   "note": "iter 31 E 16.4628 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:54:25",
+   "note": "iter 32 E 16.4262 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:54:31",
+   "note": "iter 33 E 16.3943 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:54:35",
+   "note": "iter 34 E 16.3568 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:54:40",
+   "note": "iter 35 E 16.3243 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:54:43",
+   "note": "iter 36 E 16.2935 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:54:48",
+   "note": "iter 37 E 16.2617 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:54:53",
+   "note": "iter 38 E 16.2209 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:54:59",
+   "note": "iter 39 E 16.1792 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:55:05",
+   "note": "iter 40 E 16.1471 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:55:10",
+   "note": "iter 41 E 16.112 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:55:14",
+   "note": "iter 42 E 16.0776 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:55:18",
+   "note": "iter 43 E 16.0399 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:55:24",
+   "note": "iter 44 E 16.008 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:55:30",
+   "note": "iter 45 E 15.974 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:55:35",
+   "note": "iter 46 E 15.9465 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:55:41",
+   "note": "iter 47 E 15.9095 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:55:46",
+   "note": "iter 48 E 15.8919 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:55:51",
+   "note": "iter 49 E 15.8457 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:55:56",
+   "note": "iter 50 E 15.8132 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:55:59",
+   "note": "iter 51 E 15.7919 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:56:05",
+   "note": "iter 52 E 15.7666 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:56:09",
+   "note": "iter 53 E 15.7402 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:56:15",
+   "note": "iter 54 E 15.719 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:56:20",
+   "note": "iter 55 E 15.7025 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:56:26",
+   "note": "iter 56 E 15.6798 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:56:33",
+   "note": "iter 57 E 15.6563 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:56:40",
+   "note": "iter 58 E 15.6363 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:56:46",
+   "note": "iter 59 E 15.6187 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:56:51",
+   "note": "iter 60 E 15.6037 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:56:56",
+   "note": "iter 61 E 15.5938 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:57:00",
+   "note": "iter 62 E 15.5836 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:57:06",
+   "note": "iter 63 E 15.5668 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:57:12",
+   "note": "iter 64 E 15.5477 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:57:19",
+   "note": "iter 65 E 15.526 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:57:26",
+   "note": "iter 66 E 15.5074 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:57:31",
+   "note": "iter 67 E 15.4922 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:57:37",
+   "note": "iter 68 E 15.478 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:57:42",
+   "note": "iter 69 E 15.4629 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:57:47",
+   "note": "iter 70 E 15.452 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:57:50",
+   "note": "iter 71 E 15.4433 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:57:55",
+   "note": "iter 72 E 15.4315 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:58:02",
+   "note": "iter 73 E 15.4176 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:58:09",
+   "note": "iter 74 E 15.4067 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:58:18",
+   "note": "iter 75 E 15.3976 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:58:23",
+   "note": "iter 76 E 15.3924 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:58:29",
+   "note": "iter 77 E 15.3857 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:58:35",
+   "note": "iter 78 E 15.3793 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:58:41",
+   "note": "iter 79 E 15.3738 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:58:47",
+   "note": "iter 80 E 15.3682 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:58:53",
+   "note": "iter 81 E 15.3609 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:59:00",
+   "note": "iter 82 E 15.3523 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:59:07",
+   "note": "iter 83 E 15.3407 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:59:14",
+   "note": "iter 84 E 15.3208 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:59:21",
+   "note": "iter 85 E 15.2899 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:59:27",
+   "note": "iter 86 E 15.2682 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:59:31",
+   "note": "iter 87 E 15.2565 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:59:36",
+   "note": "iter 88 E 15.2472 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:59:40",
+   "note": "iter 89 E 15.2391 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:59:42",
+   "note": "iter 90 E 15.2328 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:59:45",
+   "note": "iter 91 E 15.2258 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:59:49",
+   "note": "iter 92 E 15.2171 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:59:54",
+   "note": "iter 93 E 15.2067 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T09:59:58",
+   "note": "iter 94 E 15.1927 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:00:03",
+   "note": "iter 95 E 15.1784 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:00:08",
+   "note": "iter 96 E 15.1704 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:00:13",
+   "note": "iter 97 E 15.161 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:00:17",
+   "note": "iter 98 E 15.1533 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:00:23",
+   "note": "iter 99 E 15.1384 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:00:27",
+   "note": "iter 100 E 15.128 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:00:31",
+   "note": "iter 101 E 15.1165 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:00:36",
+   "note": "iter 102 E 15.1114 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:00:41",
+   "note": "iter 103 E 15.1076 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:00:45",
+   "note": "iter 104 E 15.1047 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:00:49",
+   "note": "iter 105 E 15.101 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:00:53",
+   "note": "iter 106 E 15.0984 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:00:57",
+   "note": "iter 107 E 15.096 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:01:01",
+   "note": "iter 108 E 15.0937 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:01:05",
+   "note": "iter 109 E 15.0915 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:01:08",
+   "note": "iter 110 E 15.0894 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:01:12",
+   "note": "iter 111 E 15.0873 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:01:16",
+   "note": "iter 112 E 15.0851 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:01:20",
+   "note": "iter 113 E 15.0829 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:01:24",
+   "note": "iter 114 E 15.0806 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:01:28",
+   "note": "iter 115 E 15.0782 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:01:32",
+   "note": "iter 116 E 15.0756 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:01:37",
+   "note": "iter 117 E 15.0725 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:01:43",
+   "note": "iter 118 E 15.0688 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:01:49",
+   "note": "iter 119 E 15.0665 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:01:52",
+   "note": "iter 120 E 15.0655 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:01:54",
+   "note": "iter 121 E 15.0647 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:01:56",
+   "note": "iter 122 E 15.0638 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:01:58",
+   "note": "iter 123 E 15.063 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:00",
+   "note": "iter 124 E 15.0622 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:02",
+   "note": "iter 125 E 15.0614 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:04",
+   "note": "iter 126 E 15.0607 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:06",
+   "note": "iter 127 E 15.0599 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:08",
+   "note": "iter 128 E 15.0592 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:10",
+   "note": "iter 129 E 15.0584 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:11",
+   "note": "iter 130 E 15.0577 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:13",
+   "note": "iter 131 E 15.0569 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:15",
+   "note": "iter 132 E 15.0562 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:17",
+   "note": "iter 133 E 15.0555 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:19",
+   "note": "iter 134 E 15.0548 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:20",
+   "note": "iter 135 E 15.0542 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:22",
+   "note": "iter 136 E 15.0535 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:24",
+   "note": "iter 137 E 15.0528 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:26",
+   "note": "iter 138 E 15.0522 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:28",
+   "note": "iter 139 E 15.0515 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:29",
+   "note": "iter 140 E 15.0509 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:31",
+   "note": "iter 141 E 15.0503 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:33",
+   "note": "iter 142 E 15.0497 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:35",
+   "note": "iter 143 E 15.0491 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:37",
+   "note": "iter 144 E 15.0485 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:38",
+   "note": "iter 145 E 15.0479 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:40",
+   "note": "iter 146 E 15.0473 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:42",
+   "note": "iter 147 E 15.0467 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:44",
+   "note": "iter 148 E 15.0461 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:46",
+   "note": "iter 149 E 15.0456 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:47",
+   "note": "iter 150 E 15.045 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:48",
+   "note": "iter 151 E 15.0445 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:50",
+   "note": "iter 152 E 15.044 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:51",
+   "note": "iter 153 E 15.0435 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:52",
+   "note": "iter 154 E 15.043 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:53",
+   "note": "iter 155 E 15.0425 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:55",
+   "note": "iter 156 E 15.042 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:56",
+   "note": "iter 157 E 15.0415 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:57",
+   "note": "iter 158 E 15.041 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:02:59",
+   "note": "iter 159 E 15.0405 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:00",
+   "note": "iter 160 E 15.04 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:01",
+   "note": "iter 161 E 15.0396 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:03",
+   "note": "iter 162 E 15.0391 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:04",
+   "note": "iter 163 E 15.0386 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:05",
+   "note": "iter 164 E 15.0381 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:07",
+   "note": "iter 165 E 15.0377 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:08",
+   "note": "iter 166 E 15.0372 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:09",
+   "note": "iter 167 E 15.0367 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:11",
+   "note": "iter 168 E 15.0363 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:12",
+   "note": "iter 169 E 15.0358 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:15",
+   "note": "iter 170 E 15.0351 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:18",
+   "note": "iter 171 E 15.0342 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:21",
+   "note": "iter 172 E 15.0334 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:23",
+   "note": "iter 173 E 15.0327 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:25",
+   "note": "iter 174 E 15.0321 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:27",
+   "note": "iter 175 E 15.0315 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:28",
+   "note": "iter 176 E 15.0311 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:29",
+   "note": "iter 177 E 15.0306 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:31",
+   "note": "iter 178 E 15.0301 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:32",
+   "note": "iter 179 E 15.0296 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:33",
+   "note": "iter 180 E 15.0292 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:35",
+   "note": "iter 181 E 15.0287 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:36",
+   "note": "iter 182 E 15.0283 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:37",
+   "note": "iter 183 E 15.0279 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:38",
+   "note": "iter 184 E 15.0274 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:40",
+   "note": "iter 185 E 15.027 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:41",
+   "note": "iter 186 E 15.0266 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:42",
+   "note": "iter 187 E 15.0262 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:44",
+   "note": "iter 188 E 15.0257 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:45",
+   "note": "iter 189 E 15.0253 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:49",
+   "note": "iter 190 E 15.0247 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:51",
+   "note": "iter 191 E 15.0242 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:53",
+   "note": "iter 192 E 15.0238 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:54",
+   "note": "iter 193 E 15.0234 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:55",
+   "note": "iter 194 E 15.023 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:57",
+   "note": "iter 195 E 15.0226 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:58",
+   "note": "iter 196 E 15.0222 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:03:59",
+   "note": "iter 197 E 15.0218 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:01",
+   "note": "iter 198 E 15.0214 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:02",
+   "note": "iter 199 E 15.021 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:03",
+   "note": "iter 200 E 15.0207 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:05",
+   "note": "iter 201 E 15.0203 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:06",
+   "note": "iter 202 E 15.0199 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:07",
+   "note": "iter 203 E 15.0195 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:09",
+   "note": "iter 204 E 15.0192 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:10",
+   "note": "iter 205 E 15.0188 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:11",
+   "note": "iter 206 E 15.0185 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:12",
+   "note": "iter 207 E 15.0181 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:14",
+   "note": "iter 208 E 15.0178 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:15",
+   "note": "iter 209 E 15.0174 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:16",
+   "note": "iter 210 E 15.0171 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:18",
+   "note": "iter 211 E 15.0168 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:19",
+   "note": "iter 212 E 15.0164 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:20",
+   "note": "iter 213 E 15.0161 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:21",
+   "note": "iter 214 E 15.0158 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:23",
+   "note": "iter 215 E 15.0155 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:24",
+   "note": "iter 216 E 15.0152 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:25",
+   "note": "iter 217 E 15.0148 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:27",
+   "note": "iter 218 E 15.0145 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:28",
+   "note": "iter 219 E 15.0142 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:29",
+   "note": "iter 220 E 15.0139 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:31",
+   "note": "iter 221 E 15.0136 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:32",
+   "note": "iter 222 E 15.0133 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:33",
+   "note": "iter 223 E 15.013 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:34",
+   "note": "iter 224 E 15.0127 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:36",
+   "note": "iter 225 E 15.0124 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:37",
+   "note": "iter 226 E 15.0121 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:38",
+   "note": "iter 227 E 15.0118 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:40",
+   "note": "iter 228 E 15.0115 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:41",
+   "note": "iter 229 E 15.0112 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:42",
+   "note": "iter 230 E 15.011 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:43",
+   "note": "iter 231 E 15.0107 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:45",
+   "note": "iter 232 E 15.0104 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:46",
+   "note": "iter 233 E 15.0101 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:47",
+   "note": "iter 234 E 15.0099 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:49",
+   "note": "iter 235 E 15.0096 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:50",
+   "note": "iter 236 E 15.0093 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:51",
+   "note": "iter 237 E 15.0091 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:53",
+   "note": "iter 238 E 15.0088 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:54",
+   "note": "iter 239 E 15.0086 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:55",
+   "note": "iter 240 E 15.0084 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:56",
+   "note": "iter 241 E 15.0081 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:58",
+   "note": "iter 242 E 15.0079 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:04:59",
+   "note": "iter 243 E 15.0077 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:00",
+   "note": "iter 244 E 15.0075 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:02",
+   "note": "iter 245 E 15.0073 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:03",
+   "note": "iter 246 E 15.0071 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:04",
+   "note": "iter 247 E 15.0069 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:06",
+   "note": "iter 248 E 15.0067 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:07",
+   "note": "iter 249 E 15.0065 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:08",
+   "note": "iter 250 E 15.0063 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:09",
+   "note": "iter 251 E 15.0062 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:11",
+   "note": "iter 252 E 15.006 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:12",
+   "note": "iter 253 E 15.0058 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:13",
+   "note": "iter 254 E 15.0057 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:15",
+   "note": "iter 255 E 15.0055 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:16",
+   "note": "iter 256 E 15.0053 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:17",
+   "note": "iter 257 E 15.0052 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:19",
+   "note": "iter 258 E 15.005 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:20",
+   "note": "iter 259 E 15.0049 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:21",
+   "note": "iter 260 E 15.0048 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:23",
+   "note": "iter 261 E 15.0046 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:24",
+   "note": "iter 262 E 15.0045 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:25",
+   "note": "iter 263 E 15.0043 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:26",
+   "note": "iter 264 E 15.0042 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:28",
+   "note": "iter 265 E 15.0041 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:29",
+   "note": "iter 266 E 15.0039 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:30",
+   "note": "iter 267 E 15.0038 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:32",
+   "note": "iter 268 E 15.0037 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:33",
+   "note": "iter 269 E 15.0036 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:34",
+   "note": "iter 270 E 15.0034 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:35",
+   "note": "iter 271 E 15.0033 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:37",
+   "note": "iter 272 E 15.0032 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:38",
+   "note": "iter 273 E 15.0031 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:39",
+   "note": "iter 274 E 15.003 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:41",
+   "note": "iter 275 E 15.0028 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:42",
+   "note": "iter 276 E 15.0027 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:43",
+   "note": "iter 277 E 15.0026 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:45",
+   "note": "iter 278 E 15.0025 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:46",
+   "note": "iter 279 E 15.0024 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:47",
+   "note": "iter 280 E 15.0023 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:49",
+   "note": "iter 281 E 15.0022 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:50",
+   "note": "iter 282 E 15.0021 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:51",
+   "note": "iter 283 E 15.002 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:53",
+   "note": "iter 284 E 15.0018 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:54",
+   "note": "iter 285 E 15.0017 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:55",
+   "note": "iter 286 E 15.0016 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:56",
+   "note": "iter 287 E 15.0015 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:58",
+   "note": "iter 288 E 15.0014 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:05:59",
+   "note": "iter 289 E 15.0013 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:00",
+   "note": "iter 290 E 15.0012 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:02",
+   "note": "iter 291 E 15.0011 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:03",
+   "note": "iter 292 E 15.001 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:04",
+   "note": "iter 293 E 15.0009 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:05",
+   "note": "iter 294 E 15.0008 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:07",
+   "note": "iter 295 E 15.0007 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:08",
+   "note": "iter 296 E 15.0006 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:09",
+   "note": "iter 297 E 15.0005 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:11",
+   "note": "iter 298 E 15.0004 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:12",
+   "note": "iter 299 E 15.0003 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:13",
+   "note": "iter 300 E 15.0002 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:15",
+   "note": "iter 301 E 15.0001 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:16",
+   "note": "iter 302 E 15 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:17",
+   "note": "iter 303 E 14.9999 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:18",
+   "note": "iter 304 E 14.9998 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:20",
+   "note": "iter 305 E 14.9997 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:21",
+   "note": "iter 306 E 14.9996 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:22",
+   "note": "iter 307 E 14.9995 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:24",
+   "note": "iter 308 E 14.9994 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:25",
+   "note": "iter 309 E 14.9994 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:26",
+   "note": "iter 310 E 14.9993 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:28",
+   "note": "iter 311 E 14.9992 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:29",
+   "note": "iter 312 E 14.9991 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:30",
+   "note": "iter 313 E 14.999 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:31",
+   "note": "iter 314 E 14.9989 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:33",
+   "note": "iter 315 E 14.9988 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:34",
+   "note": "iter 316 E 14.9987 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:35",
+   "note": "iter 317 E 14.9986 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:37",
+   "note": "iter 318 E 14.9986 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:38",
+   "note": "iter 319 E 14.9985 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:39",
+   "note": "iter 320 E 14.9984 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:41",
+   "note": "iter 321 E 14.9983 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:42",
+   "note": "iter 322 E 14.9982 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:43",
+   "note": "iter 323 E 14.9982 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:44",
+   "note": "iter 324 E 14.9981 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:46",
+   "note": "iter 325 E 14.998 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:47",
+   "note": "iter 326 E 14.9979 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:48",
+   "note": "iter 327 E 14.9978 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:50",
+   "note": "iter 328 E 14.9978 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:51",
+   "note": "iter 329 E 14.9977 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:52",
+   "note": "iter 330 E 14.9976 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:54",
+   "note": "iter 331 E 14.9975 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:55",
+   "note": "iter 332 E 14.9975 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:56",
+   "note": "iter 333 E 14.9974 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:58",
+   "note": "iter 334 E 14.9973 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:06:59",
+   "note": "iter 335 E 14.9972 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:00",
+   "note": "iter 336 E 14.9972 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:01",
+   "note": "iter 337 E 14.9971 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:03",
+   "note": "iter 338 E 14.997 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:04",
+   "note": "iter 339 E 14.9969 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:05",
+   "note": "iter 340 E 14.9969 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:06",
+   "note": "iter 341 E 14.9968 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:08",
+   "note": "iter 342 E 14.9967 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:09",
+   "note": "iter 343 E 14.9966 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:10",
+   "note": "iter 344 E 14.9966 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:12",
+   "note": "iter 345 E 14.9965 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:13",
+   "note": "iter 346 E 14.9964 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:14",
+   "note": "iter 347 E 14.9963 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:15",
+   "note": "iter 348 E 14.9963 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:17",
+   "note": "iter 349 E 14.9962 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:18",
+   "note": "iter 350 E 14.9961 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:19",
+   "note": "iter 351 E 14.9961 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:20",
+   "note": "iter 352 E 14.996 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:22",
+   "note": "iter 353 E 14.9959 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:23",
+   "note": "iter 354 E 14.9958 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:24",
+   "note": "iter 355 E 14.9958 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:26",
+   "note": "iter 356 E 14.9957 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:27",
+   "note": "iter 357 E 14.9956 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:28",
+   "note": "iter 358 E 14.9955 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:29",
+   "note": "iter 359 E 14.9955 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:31",
+   "note": "iter 360 E 14.9954 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:32",
+   "note": "iter 361 E 14.9953 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:33",
+   "note": "iter 362 E 14.9952 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:35",
+   "note": "iter 363 E 14.9952 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:36",
+   "note": "iter 364 E 14.9951 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:37",
+   "note": "iter 365 E 14.995 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:38",
+   "note": "iter 366 E 14.995 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:40",
+   "note": "iter 367 E 14.9949 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:41",
+   "note": "iter 368 E 14.9948 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:42",
+   "note": "iter 369 E 14.9947 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:43",
+   "note": "iter 370 E 14.9947 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:45",
+   "note": "iter 371 E 14.9946 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:46",
+   "note": "iter 372 E 14.9945 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:47",
+   "note": "iter 373 E 14.9945 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:48",
+   "note": "iter 374 E 14.9944 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:50",
+   "note": "iter 375 E 14.9943 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:51",
+   "note": "iter 376 E 14.9942 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:52",
+   "note": "iter 377 E 14.9942 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:54",
+   "note": "iter 378 E 14.9941 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:55",
+   "note": "iter 379 E 14.994 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:56",
+   "note": "iter 380 E 14.994 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:57",
+   "note": "iter 381 E 14.9939 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:07:59",
+   "note": "iter 382 E 14.9938 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:08:00",
+   "note": "iter 383 E 14.9937 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:08:01",
+   "note": "iter 384 E 14.9937 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:08:02",
+   "note": "iter 385 E 14.9936 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:08:04",
+   "note": "iter 386 E 14.9935 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:08:05",
+   "note": "iter 387 E 14.9935 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:08:06",
+   "note": "iter 388 E 14.9934 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:08:08",
+   "note": "iter 389 E 14.9933 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:08:09",
+   "note": "iter 390 E 14.9932 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:08:10",
+   "note": "iter 391 E 14.9932 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:08:11",
+   "note": "iter 392 E 14.9931 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:08:13",
+   "note": "iter 393 E 14.993 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:08:14",
+   "note": "iter 394 E 14.9929 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:08:15",
+   "note": "iter 395 E 14.9928 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:08:17",
+   "note": "iter 396 E 14.9928 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:08:18",
+   "note": "iter 397 E 14.9927 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:08:19",
+   "note": "iter 398 E 14.9926 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:08:20",
+   "note": "iter 399 E 14.9925 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:08:22",
+   "note": "iter 400 E 14.9682 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:08:30",
+   "note": "iter 401 E 14.8374 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:08:35",
+   "note": "iter 402 E 14.8054 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:08:40",
+   "note": "iter 403 E 14.7775 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:08:46",
+   "note": "iter 404 E 14.7741 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:08:50",
+   "note": "iter 405 E 14.7705 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:08:52",
+   "note": "iter 406 E 14.7664 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:08:54",
+   "note": "iter 407 E 14.7542 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:08:56",
+   "note": "iter 408 E 14.7506 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:08:58",
+   "note": "iter 409 E 14.7467 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:09:00",
+   "note": "iter 410 E 14.7421 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:09:01",
+   "note": "iter 411 E 14.7365 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:09:06",
+   "note": "iter 412 E 14.7091 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:09:08",
+   "note": "iter 413 E 14.7047 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:09:17",
+   "note": "iter 414 E 14.6783 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:09:23",
+   "note": "iter 415 E 14.6568 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:09:25",
+   "note": "iter 416 E 14.6566 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:09:27",
+   "note": "iter 417 E 14.6564 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:09:30",
+   "note": "iter 418 E 14.6562 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:09:32",
+   "note": "iter 419 E 14.656 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:09:34",
+   "note": "iter 420 E 14.6558 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:09:37",
+   "note": "iter 421 E 14.6556 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:09:39",
+   "note": "iter 422 E 14.6554 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:09:42",
+   "note": "iter 423 E 14.6551 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:09:45",
+   "note": "iter 424 E 14.6548 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:09:48",
+   "note": "iter 425 E 14.6543 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:09:57",
+   "note": "iter 426 E 14.6519 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:10:04",
+   "note": "iter 427 E 14.649 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:10:11",
+   "note": "iter 428 E 14.6458 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:10:16",
+   "note": "iter 429 E 14.6427 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:10:21",
+   "note": "iter 430 E 14.6401 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:10:26",
+   "note": "iter 431 E 14.6378 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:10:31",
+   "note": "iter 432 E 14.6358 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:10:36",
+   "note": "iter 433 E 14.6339 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:10:43",
+   "note": "iter 434 E 14.6319 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:10:48",
+   "note": "iter 435 E 14.631 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:10:51",
+   "note": "iter 436 E 14.6306 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:10:56",
+   "note": "iter 437 E 14.6301 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:10:59",
+   "note": "iter 438 E 14.6298 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:01",
+   "note": "iter 439 E 14.6295 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:03",
+   "note": "iter 440 E 14.6293 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:05",
+   "note": "iter 441 E 14.629 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:07",
+   "note": "iter 442 E 14.6287 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:10",
+   "note": "iter 443 E 14.6285 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:12",
+   "note": "iter 444 E 14.6283 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:14",
+   "note": "iter 445 E 14.628 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:16",
+   "note": "iter 446 E 14.6278 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:18",
+   "note": "iter 447 E 14.6276 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:21",
+   "note": "iter 448 E 14.6274 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:22",
+   "note": "iter 449 E 14.6272 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:24",
+   "note": "iter 450 E 14.627 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:26",
+   "note": "iter 451 E 14.6268 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:28",
+   "note": "iter 452 E 14.6266 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:29",
+   "note": "iter 453 E 14.6264 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:31",
+   "note": "iter 454 E 14.6263 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:33",
+   "note": "iter 455 E 14.6261 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:35",
+   "note": "iter 456 E 14.6259 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:36",
+   "note": "iter 457 E 14.6258 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:38",
+   "note": "iter 458 E 14.6256 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:40",
+   "note": "iter 459 E 14.6255 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:42",
+   "note": "iter 460 E 14.6253 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:43",
+   "note": "iter 461 E 14.6252 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:45",
+   "note": "iter 462 E 14.6251 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:46",
+   "note": "iter 463 E 14.6249 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:47",
+   "note": "iter 464 E 14.6248 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:49",
+   "note": "iter 465 E 14.6247 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:50",
+   "note": "iter 466 E 14.6246 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:51",
+   "note": "iter 467 E 14.6244 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:53",
+   "note": "iter 468 E 14.6243 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:54",
+   "note": "iter 469 E 14.6242 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:55",
+   "note": "iter 470 E 14.6241 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:57",
+   "note": "iter 471 E 14.624 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:58",
+   "note": "iter 472 E 14.6239 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:11:59",
+   "note": "iter 473 E 14.6238 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:01",
+   "note": "iter 474 E 14.6237 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:02",
+   "note": "iter 475 E 14.6236 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:03",
+   "note": "iter 476 E 14.6235 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:05",
+   "note": "iter 477 E 14.6234 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:06",
+   "note": "iter 478 E 14.6233 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:07",
+   "note": "iter 479 E 14.6232 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:09",
+   "note": "iter 480 E 14.6231 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:10",
+   "note": "iter 481 E 14.623 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:11",
+   "note": "iter 482 E 14.6229 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:12",
+   "note": "iter 483 E 14.6228 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:14",
+   "note": "iter 484 E 14.6227 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:15",
+   "note": "iter 485 E 14.6227 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:16",
+   "note": "iter 486 E 14.6226 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:18",
+   "note": "iter 487 E 14.6225 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:19",
+   "note": "iter 488 E 14.6224 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:20",
+   "note": "iter 489 E 14.6223 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:22",
+   "note": "iter 490 E 14.6223 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:23",
+   "note": "iter 491 E 14.6222 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:24",
+   "note": "iter 492 E 14.6221 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:25",
+   "note": "iter 493 E 14.622 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:26",
+   "note": "iter 494 E 14.622 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:27",
+   "note": "iter 495 E 14.6219 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:29",
+   "note": "iter 496 E 14.6218 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:30",
+   "note": "iter 497 E 14.6218 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:31",
+   "note": "iter 498 E 14.6217 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:32",
+   "note": "iter 499 E 14.6216 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:33",
+   "note": "iter 500 E 14.6216 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:34",
+   "note": "iter 501 E 14.6215 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:35",
+   "note": "iter 502 E 14.6214 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:36",
+   "note": "iter 503 E 14.6214 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:37",
+   "note": "iter 504 E 14.6213 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:38",
+   "note": "iter 505 E 14.6213 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:39",
+   "note": "iter 506 E 14.6212 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:40",
+   "note": "iter 507 E 14.6211 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:41",
+   "note": "iter 508 E 14.6211 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:42",
+   "note": "iter 509 E 14.621 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:42",
+   "note": "iter 510 E 14.621 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:43",
+   "note": "iter 511 E 14.6209 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:44",
+   "note": "iter 512 E 14.6209 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:45",
+   "note": "iter 513 E 14.6208 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:46",
+   "note": "iter 514 E 14.6208 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:47",
+   "note": "iter 515 E 14.6207 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:48",
+   "note": "iter 516 E 14.6207 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:49",
+   "note": "iter 517 E 14.6206 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:49",
+   "note": "iter 518 E 14.6206 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:50",
+   "note": "iter 519 E 14.6205 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:51",
+   "note": "iter 520 E 14.6205 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:52",
+   "note": "iter 521 E 14.6204 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:53",
+   "note": "iter 522 E 14.6204 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:54",
+   "note": "iter 523 E 14.6204 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:55",
+   "note": "iter 524 E 14.6203 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:56",
+   "note": "iter 525 E 14.6203 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:57",
+   "note": "iter 526 E 14.6202 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:57",
+   "note": "iter 527 E 14.6202 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:58",
+   "note": "iter 528 E 14.6201 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:12:59",
+   "note": "iter 529 E 14.6201 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:00",
+   "note": "iter 530 E 14.6201 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:01",
+   "note": "iter 531 E 14.62 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:02",
+   "note": "iter 532 E 14.62 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:03",
+   "note": "iter 533 E 14.62 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:04",
+   "note": "iter 534 E 14.6199 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:05",
+   "note": "iter 535 E 14.6199 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:05",
+   "note": "iter 536 E 14.6198 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:06",
+   "note": "iter 537 E 14.6198 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:07",
+   "note": "iter 538 E 14.6198 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:08",
+   "note": "iter 539 E 14.6197 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:09",
+   "note": "iter 540 E 14.6197 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:10",
+   "note": "iter 541 E 14.6197 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:11",
+   "note": "iter 542 E 14.6196 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:12",
+   "note": "iter 543 E 14.6196 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:13",
+   "note": "iter 544 E 14.6196 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:13",
+   "note": "iter 545 E 14.6195 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:14",
+   "note": "iter 546 E 14.6195 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:15",
+   "note": "iter 547 E 14.6195 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:16",
+   "note": "iter 548 E 14.6194 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:17",
+   "note": "iter 549 E 14.6194 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:18",
+   "note": "iter 550 E 14.6194 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:19",
+   "note": "iter 551 E 14.6194 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:20",
+   "note": "iter 552 E 14.6193 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:20",
+   "note": "iter 553 E 14.6193 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:21",
+   "note": "iter 554 E 14.6193 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:22",
+   "note": "iter 555 E 14.6192 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:23",
+   "note": "iter 556 E 14.6192 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:24",
+   "note": "iter 557 E 14.6192 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:25",
+   "note": "iter 558 E 14.6192 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:26",
+   "note": "iter 559 E 14.6191 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:27",
+   "note": "iter 560 E 14.6191 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:28",
+   "note": "iter 561 E 14.6191 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:28",
+   "note": "iter 562 E 14.619 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:29",
+   "note": "iter 563 E 14.619 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:30",
+   "note": "iter 564 E 14.619 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:31",
+   "note": "iter 565 E 14.619 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:32",
+   "note": "iter 566 E 14.6189 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:33",
+   "note": "iter 567 E 14.6189 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:34",
+   "note": "iter 568 E 14.6189 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:35",
+   "note": "iter 569 E 14.6189 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:36",
+   "note": "iter 570 E 14.6188 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:36",
+   "note": "iter 571 E 14.6188 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:37",
+   "note": "iter 572 E 14.6188 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:38",
+   "note": "iter 573 E 14.6188 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:39",
+   "note": "iter 574 E 14.6187 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:40",
+   "note": "iter 575 E 14.6187 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:41",
+   "note": "iter 576 E 14.6187 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:42",
+   "note": "iter 577 E 14.6187 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:42",
+   "note": "iter 578 E 14.6187 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:43",
+   "note": "iter 579 E 14.6186 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:44",
+   "note": "iter 580 E 14.6186 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:45",
+   "note": "iter 581 E 14.6186 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:46",
+   "note": "iter 582 E 14.6186 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:47",
+   "note": "iter 583 E 14.6185 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:48",
+   "note": "iter 584 E 14.6185 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:49",
+   "note": "iter 585 E 14.6185 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:50",
+   "note": "iter 586 E 14.6185 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:50",
+   "note": "iter 587 E 14.6185 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:51",
+   "note": "iter 588 E 14.6184 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:52",
+   "note": "iter 589 E 14.6184 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:53",
+   "note": "iter 590 E 14.6184 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:54",
+   "note": "iter 591 E 14.6184 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:55",
+   "note": "iter 592 E 14.6184 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:56",
+   "note": "iter 593 E 14.6183 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:56",
+   "note": "iter 594 E 14.6183 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:57",
+   "note": "iter 595 E 14.6183 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:58",
+   "note": "iter 596 E 14.6183 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:13:59",
+   "note": "iter 597 E 14.6183 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:00",
+   "note": "iter 598 E 14.6183 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:01",
+   "note": "iter 599 E 14.6182 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:02",
+   "note": "iter 600 E 14.6182 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:03",
+   "note": "iter 601 E 14.6182 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:03",
+   "note": "iter 602 E 14.6182 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:04",
+   "note": "iter 603 E 14.6182 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:05",
+   "note": "iter 604 E 14.6182 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:06",
+   "note": "iter 605 E 14.6181 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:07",
+   "note": "iter 606 E 14.6181 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:08",
+   "note": "iter 607 E 14.6181 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:09",
+   "note": "iter 608 E 14.6181 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:10",
+   "note": "iter 609 E 14.6181 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:10",
+   "note": "iter 610 E 14.6181 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:11",
+   "note": "iter 611 E 14.618 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:12",
+   "note": "iter 612 E 14.618 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:13",
+   "note": "iter 613 E 14.618 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:14",
+   "note": "iter 614 E 14.618 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:15",
+   "note": "iter 615 E 14.618 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:16",
+   "note": "iter 616 E 14.618 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:17",
+   "note": "iter 617 E 14.6179 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:17",
+   "note": "iter 618 E 14.6179 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:18",
+   "note": "iter 619 E 14.6179 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:19",
+   "note": "iter 620 E 14.6179 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:20",
+   "note": "iter 621 E 14.6179 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:21",
+   "note": "iter 622 E 14.6179 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:22",
+   "note": "iter 623 E 14.6179 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:23",
+   "note": "iter 624 E 14.6178 dl0 0"
+  },
+  {
+   "state": "relaxing",
+   "t": "2026-12-22T10:14:24",
+   "note": "iter 625 E 14.6178 dl0 0"
+  },
+  {
+   "state": "settled",
+   "t": "2026-12-22T10:14:24",
+   "note": "stalled at iter 626 (not strict convergence): energy change < 1e-06, rest-length change < 1e-06, movement < 0.01 R, for 3 rounds"
+  }
+ ],
+ "params": {
+  "mu": 0.5,
+  "EA": 127.5482141580345,
+  "EI": 0.009972300410590593,
+  "GJ": 0.0,
+  "k_contact": 33860.83812126543,
+  "rest_length_ratio": 0.9992165969523382,
+  "rest_curvature": 0.0,
+  "curl": 0.0,
+  "curl_aniso": false,
+  "ref_smooth": 0.0,
+  "ref_scale": 0.0,
+  "ref_inplane": null,
+  "creep_tau": 0.0,
+  "hours": 0.0,
+  "tpi": 0.0,
+  "twist_dir": "Z",
+  "twist_live": 0.0,
+  "slip_step_max": 0.2,
+  "capstan_slip": false,
+  "outer_max": 6000,
+  "tol_len": 1e-06,
+  "tol_energy": 1e-08,
+  "stall_tol": 1e-06,
+  "stall_rounds": 3,
+  "stall_move": 0.01
+ },
+ "R": 0.18205146366462296,
+ "n_yarns": 25,
+ "n_vertices": 5713,
+ "n_contacts": 1559,
+ "energy_log": [
+  {
+   "iter": 577,
+   "E": 14.618678763186606,
+   "max_dl0": 0.0,
+   "max_dx": 0.0005688267837378191
+  },
+  {
+   "iter": 578,
+   "E": 14.618656398255794,
+   "max_dl0": 0.0,
+   "max_dx": 0.0005642021681993015
+  },
+  {
+   "iter": 579,
+   "E": 14.618634250809535,
+   "max_dl0": 0.0,
+   "max_dx": 0.0005598660717129889
+  },
+  {
+   "iter": 580,
+   "E": 14.618612317942507,
+   "max_dl0": 0.0,
+   "max_dx": 0.0005555077762355864
+  },
+  {
+   "iter": 581,
+   "E": 14.618590596447312,
+   "max_dl0": 0.0,
+   "max_dx": 0.0005511063479808342
+  },
+  {
+   "iter": 582,
+   "E": 14.618569084011561,
+   "max_dl0": 0.0,
+   "max_dx": 0.0005466607593298534
+  },
+  {
+   "iter": 583,
+   "E": 14.618547861790164,
+   "max_dl0": 0.0,
+   "max_dx": 0.0005389344974009447
+  },
+  {
+   "iter": 584,
+   "E": 14.618526925698253,
+   "max_dl0": 0.0,
+   "max_dx": 0.0005321282067285438
+  },
+  {
+   "iter": 585,
+   "E": 14.61850626938643,
+   "max_dl0": 0.0,
+   "max_dx": 0.0005303646930272521
+  },
+  {
+   "iter": 586,
+   "E": 14.618485878692715,
+   "max_dl0": 0.0,
+   "max_dx": 0.0005204984942395185
+  },
+  {
+   "iter": 587,
+   "E": 14.618465749804828,
+   "max_dl0": 0.0,
+   "max_dx": 0.0005124148233228709
+  },
+  {
+   "iter": 588,
+   "E": 14.61844587542041,
+   "max_dl0": 0.0,
+   "max_dx": 0.0005048894211032717
+  },
+  {
+   "iter": 589,
+   "E": 14.618426255173144,
+   "max_dl0": 0.0,
+   "max_dx": 0.000497322666857869
+  },
+  {
+   "iter": 590,
+   "E": 14.618406881308273,
+   "max_dl0": 0.0,
+   "max_dx": 0.0004899888581402223
+  },
+  {
+   "iter": 591,
+   "E": 14.618387713864886,
+   "max_dl0": 0.0,
+   "max_dx": 0.0004805596651724642
+  },
+  {
+   "iter": 592,
+   "E": 14.618368748478836,
+   "max_dl0": 0.0,
+   "max_dx": 0.00045831318439404356
+  },
+  {
+   "iter": 593,
+   "E": 14.618349981462323,
+   "max_dl0": 0.0,
+   "max_dx": 0.0004421122940900801
+  },
+  {
+   "iter": 594,
+   "E": 14.61833141045643,
+   "max_dl0": 0.0,
+   "max_dx": 0.0004293509926274197
+  },
+  {
+   "iter": 595,
+   "E": 14.618313031779154,
+   "max_dl0": 0.0,
+   "max_dx": 0.00041833589943252036
+  },
+  {
+   "iter": 596,
+   "E": 14.618294843193082,
+   "max_dl0": 0.0,
+   "max_dx": 0.00040851936013375223
+  },
+  {
+   "iter": 597,
+   "E": 14.618276841134044,
+   "max_dl0": 0.0,
+   "max_dx": 0.00039960708193298444
+  },
+  {
+   "iter": 598,
+   "E": 14.618259021238893,
+   "max_dl0": 0.0,
+   "max_dx": 0.0003953107219443197
+  },
+  {
+   "iter": 599,
+   "E": 14.618241378431376,
+   "max_dl0": 0.0,
+   "max_dx": 0.0003878592097841249
+  },
+  {
+   "iter": 600,
+   "E": 14.618223907665051,
+   "max_dl0": 0.0,
+   "max_dx": 0.00038281854609500954
+  },
+  {
+   "iter": 601,
+   "E": 14.618206604643245,
+   "max_dl0": 0.0,
+   "max_dx": 0.00038662831394820074
+  },
+  {
+   "iter": 602,
+   "E": 14.61818946496914,
+   "max_dl0": 0.0,
+   "max_dx": 0.00039022227629015305
+  },
+  {
+   "iter": 603,
+   "E": 14.618172483768879,
+   "max_dl0": 0.0,
+   "max_dx": 0.0003936216804847348
+  },
+  {
+   "iter": 604,
+   "E": 14.618155656171766,
+   "max_dl0": 0.0,
+   "max_dx": 0.0003968414815433974
+  },
+  {
+   "iter": 605,
+   "E": 14.618138978152759,
+   "max_dl0": 0.0,
+   "max_dx": 0.00039989128512996075
+  },
+  {
+   "iter": 606,
+   "E": 14.618122444902541,
+   "max_dl0": 0.0,
+   "max_dx": 0.0004027804267705548
+  },
+  {
+   "iter": 607,
+   "E": 14.618106052136573,
+   "max_dl0": 0.0,
+   "max_dx": 0.00040552466603482884
+  },
+  {
+   "iter": 608,
+   "E": 14.618089796001641,
+   "max_dl0": 0.0,
+   "max_dx": 0.0004081309063037608
+  },
+  {
+   "iter": 609,
+   "E": 14.618073672641541,
+   "max_dl0": 0.0,
+   "max_dx": 0.0004106079460166612
+  },
+  {
+   "iter": 610,
+   "E": 14.618057678295653,
+   "max_dl0": 0.0,
+   "max_dx": 0.00041296163867698965
+  },
+  {
+   "iter": 611,
+   "E": 14.618041809180587,
+   "max_dl0": 0.0,
+   "max_dx": 0.0004152001290824714
+  },
+  {
+   "iter": 612,
+   "E": 14.618026060867935,
+   "max_dl0": 0.0,
+   "max_dx": 0.00041733358603313064
+  },
+  {
+   "iter": 613,
+   "E": 14.618010430251982,
+   "max_dl0": 0.0,
+   "max_dx": 0.0004193649905701591
+  },
+  {
+   "iter": 614,
+   "E": 14.617994914056178,
+   "max_dl0": 0.0,
+   "max_dx": 0.0004213012448923692
+  },
+  {
+   "iter": 615,
+   "E": 14.617979508755003,
+   "max_dl0": 0.0,
+   "max_dx": 0.00042314890268801975
+  },
+  {
+   "iter": 616,
+   "E": 14.617964211157485,
+   "max_dl0": 0.0,
+   "max_dx": 0.00042491370957176144
+  },
+  {
+   "iter": 617,
+   "E": 14.617949018066193,
+   "max_dl0": 0.0,
+   "max_dx": 0.00042660128534333097
+  },
+  {
+   "iter": 618,
+   "E": 14.617933926193563,
+   "max_dl0": 0.0,
+   "max_dx": 0.0004281910176278103
+  },
+  {
+   "iter": 619,
+   "E": 14.61791893247699,
+   "max_dl0": 0.0,
+   "max_dx": 0.00042971389658230663
+  },
+  {
+   "iter": 620,
+   "E": 14.617904034021567,
+   "max_dl0": 0.0,
+   "max_dx": 0.0004311710858049267
+  },
+  {
+   "iter": 621,
+   "E": 14.617889227802937,
+   "max_dl0": 0.0,
+   "max_dx": 0.00043257168343835417
+  },
+  {
+   "iter": 622,
+   "E": 14.617874510609552,
+   "max_dl0": 0.0,
+   "max_dx": 0.0004339163138284974
+  },
+  {
+   "iter": 623,
+   "E": 14.617859881545373,
+   "max_dl0": 0.0,
+   "max_dx": 0.0004352267639617935
+  },
+  {
+   "iter": 624,
+   "E": 14.617845338468632,
+   "max_dl0": 0.0,
+   "max_dx": 0.0004364849174161023
+  },
+  {
+   "iter": 625,
+   "E": 14.617830878348853,
+   "max_dl0": 0.0,
+   "max_dx": 0.0004377038444101089
+  },
+  {
+   "iter": 626,
+   "E": 14.617816498510257,
+   "max_dl0": 0.0,
+   "max_dx": 0.0004388825804602092
+  }
+ ],
+ "summary": {
+  "start": {
+   "total": 25.70698088527955,
+   "stretch": 0.0401933326619534,
+   "bend": 25.66678755253436,
+   "shell": 0.0,
+   "torsion": 0.0,
+   "limits": 0.0,
+   "contact": 8.323652878061694e-11
+  },
+  "end": {
+   "total": 14.617816498510257,
+   "stretch": 0.1048327208735614,
+   "bend": 14.367470130317491,
+   "shell": 0.0,
+   "torsion": 0.0,
+   "limits": 0.0,
+   "contact": 0.1455136473192038
+  },
+  "method": "shell_fold",
+  "fold_summary": "fold_summary.json",
+  "checks": {
+   "ok": true,
+   "failures": []
+  }
+ }
+}

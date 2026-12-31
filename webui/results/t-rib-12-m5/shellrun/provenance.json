@@ -1,0 +1,24 @@
+{
+ "frozen": false,
+ "git_commit": "",
+ "git_dirty": false,
+ "shell_sim_sha256": "1b89a0c021c9c8ec9f1a52029fa8c52e9685f65fceabb4211f07fb4ef5d2502f",
+ "files": {
+  "campaign.py": "00735bf5de2da0273b1a01a2cf547ad1e192c70273962a06648974141bef2d6f",
+  "shell_campaign.py": "07e1a471e46ceff44fa98adb9bc6c26316972d2341a93cfa9707ec60fc2430fd",
+  "shell_run.py": "1ce1e3a57cc1ee6105f63b0a0a51488d54d6924233df015e5f885c4fd9773dbf",
+  "shell_metrics.py": "5949264842284c83df1c0cfdb0b70c6df006abaf50acdc4670ffc36a03304e13",
+  "shell_sim.py": "1b89a0c021c9c8ec9f1a52029fa8c52e9685f65fceabb4211f07fb4ef5d2502f",
+  "shell_policy.py": "c5ed0d235ea689eeece866680de974790ad43c427f5aa5c5aa049d2aa84f10bf",
+  "platform_compat.py": "e3841ee722b22ce61f76827fb5272143aa093c4de2fe742bd2d18760ca224d0d"
+ },
+ "matches_manifest": null,
+ "manifest_frozen": null,
+ "python": "3.13.18",
+ "host": "43869c415641",
+ "t": "2026-12-22T08:09:55",
+ "numpy": "2.1.3",
+ "scipy": "1.16.3",
+ "jax": "0.11.1",
+ "jaxlib": "0.11.1"
+}

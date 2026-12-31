@@ -1,0 +1,8 @@
+{
+ "ok": false,
+ "reasons": [
+  "state.json says failed: median interior wale spacing (loops along a course) changed by 11.9 %, beyond the 10 % that relaxation changes a real kn; median interior course spacing (between courses) changed by 11.4 %, beyond the 10 % that relaxation changes a real knit "
+ ],
+ "accepted": true,
+ "unravel_gate": 1.0
+}

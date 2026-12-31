@@ -1,0 +1,49 @@
+{
+ "schema": "shell_fold_summary_v1",
+ "sign": -1.0,
+ "gain": 0.0,
+ "eps": 0.001,
+ "relations": {
+  "R1_loop_vs_course_strain_minus_course_mean": {
+   "corr": -0.2110823437264909,
+   "share_agree": null,
+   "n": 0,
+   "expected_sign": -1.0
+  },
+  "R2_course_spacing_vs_loop_length": {
+   "corr": 0.06388889049043092,
+   "share_agree": null,
+   "n": 0,
+   "expected_sign": 1.0
+  },
+  "R2_wale_spacing_vs_loop_length": {
+   "corr": -0.09320356842296264,
+   "share_agree": null,
+   "n": 0,
+   "expected_sign": 1.0
+  },
+  "R3_course_spacing_vs_wale_strain": {
+   "corr": 0.12272178872603051,
+   "share_agree": 0.7083333333333334,
+   "n": 72,
+   "expected_sign": 1.0
+  },
+  "R3_wale_spacing_vs_course_strain": {
+   "corr": 0.3684599639750445,
+   "share_agree": 0.4666666666666667,
+   "n": 60,
+   "expected_sign": 1.0
+  },
+  "R1_R2_all_agree_share": null,
+  "spacing_vs_shell_target_rms": {
+   "course": 0.19024141480119197,
+   "wale": 0.4210114853124917
+  },
+  "loop_length_change": {
+   "min": -4.218847493575595e-15,
+   "max": 1.3100631690576847e-14,
+   "mean": 4.051543051670276e-15
+  }
+ },
+ "state": "settled"
+}
